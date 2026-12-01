@@ -35,7 +35,7 @@
   <img src="https://github-readme-streak-stats.herokuapp.com?user=sagaryadav9869-hash&theme=dark&hide_border=true&background=0d1117" alt="GitHub Streak" />
 </p>
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sagaryadav9869-hash&layout=compact&theme=dark&hide_border=true&bg_color=0d1117" alt="Top Languages" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sagaryadav9869-hash&layout=compact&theme=dark&hide_border=true&bg_color=0d1117&langs_count=6" alt="Top Languages" />
 </p>
 
 <br>
