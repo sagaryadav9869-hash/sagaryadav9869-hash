@@ -11,6 +11,7 @@
 - 📫 How to reach me **Sagaryadav9869@gmail.com**
 
 <br>
+
 ### Languages, Tools & Domains:
 <p align="center">
   <img src="https://img.icons8.com/color/48/power-bi.png" alt="Power BI" title="Power BI" width="45" height="45"/>&nbsp;&nbsp;
@@ -24,7 +25,6 @@
   <img src="https://img.icons8.com/color/48/artificial-intelligence.png" alt="Artificial Intelligence (AI)" title="Artificial Intelligence" width="45" height="45"/>&nbsp;&nbsp;
   <img src="https://img.icons8.com/color/48/bot.png" alt="Natural Language Processing (NLP)" title="Natural Language Processing (NLP)" width="45" height="45"/>
 </p>
-
 
 <br>
 
@@ -49,4 +49,3 @@
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=sagaryadav9869-hash&show_icons=true&locale=en" alt="Sagar's GitHub Stats" />
 </p>
-
